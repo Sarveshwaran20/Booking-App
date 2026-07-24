@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Suvarna Subikshaa Homes - Mobile Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="header-content">
+        <h1>SUVARNA SUBIKSHAA HOMES</h1>
+        <div id="statusBadge" class="status-badge loading">
+          <span id="statusText">Connecting...</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-wrapper">
+      <div class="info-bar">
+        <h2>Interactive Layout Plan</h2>
+        <div class="legend">
+          <div class="legend-item">
+            <span class="color-box available-box"></span>
+            <span>Available</span>
+          </div>
+          <div class="legend-item">
+            <span class="color-box booked-box"></span>
+            <span>Booked</span>
+          </div>
+          <div class="legend-item">
+            <span class="color-box road-box"></span>
+            <span>Road</span>
+          </div>
+          <div class="legend-item">
+            <span class="color-box" style="background: #fde047"></span>
+            <span>Utility</span>
+          </div>
+        </div>
+      </div>
+
+      <main class="map-container">
+        <div class="scroll-wrapper">
+          <svg
+            viewBox="0 0 1600 680"
+            class="site-map"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <defs>
+              <g id="tree">
+                <circle cx="3" cy="5" r="14" fill="rgba(0,0,0,0.15)" />
+                <circle cx="0" cy="0" r="15" fill="#166534" />
+                <circle cx="-4" cy="-5" r="10" fill="#22c55e" />
+                <circle cx="5" cy="3" r="6" fill="#4ade80" />
+              </g>
+            </defs>
+
+            <rect x="70" y="260" width="1380" height="105" class="road-shape" />
+            <text x="450" y="320" class="road-text">
+              33 FEET WIDE LAYOUT ROAD
+            </text>
+
+            <path
+              d="M 1450,0 L 1600,0 L 1600,680 L 1400,680 L 1450,365 Z"
+              fill="#94a3b8"
+            />
+            <text
+              x="1450"
+              y="500"
+              class="road-text"
+              transform="rotate(-85 1450,500)"
+              style="font-size: 18px"
+            >
+              72 FEET WIDE DISTRICT ROAD (MDR-984)
+            </text>
+            <text
+              x="1410"
+              y="620"
+              fill="white"
+              font-weight="bold"
+              font-size="14"
+              transform="rotate(-85 1410,620)"
+            >
+              VADAVALLI ➔
+            </text>
+
+            <rect
+              x="10"
+              y="50"
+              width="60"
+              height="95"
+              fill="#fef08a"
+              stroke="#ca8a04"
+              stroke-width="2"
+              rx="4"
+            />
+            <text
+              x="40"
+              y="97"
+              fill="#854d0e"
+              font-size="11"
+              font-weight="bold"
+              text-anchor="middle"
+              transform="rotate(-90 40,97)"
+            >
+              PUBLIC USAGE
+            </text>
+
+            <rect
+              x="10"
+              y="155"
+              width="60"
+              height="95"
+              fill="#fef08a"
+              stroke="#ca8a04"
+              stroke-width="2"
+              rx="4"
+            />
+            <text
+              x="40"
+              y="202"
+              fill="#854d0e"
+              font-size="12"
+              font-weight="bold"
+              text-anchor="middle"
+              transform="rotate(-90 40,202)"
+            >
+              TNEB
+            </text>
+
+            <use href="#tree" x="100" y="25" />
+            <use href="#tree" x="130" y="30" />
+            <use href="#tree" x="250" y="20" />
+            <use href="#tree" x="280" y="30" />
+            <use href="#tree" x="400" y="18" />
+            <use href="#tree" x="430" y="28" />
+            <use href="#tree" x="460" y="20" />
+            <use href="#tree" x="650" y="22" />
+            <use href="#tree" x="680" y="32" />
+            <use href="#tree" x="800" y="20" />
+            <use href="#tree" x="840" y="30" />
+            <use href="#tree" x="1000" y="22" />
+            <use href="#tree" x="1040" y="32" />
+            <use href="#tree" x="1070" y="20" />
+            <use href="#tree" x="100" y="580" />
+            <use href="#tree" x="140" y="590" />
+            <use href="#tree" x="300" y="585" />
+            <use href="#tree" x="330" y="575" />
+            <use href="#tree" x="500" y="590" />
+            <use href="#tree" x="540" y="580" />
+            <use href="#tree" x="700" y="585" />
+            <use href="#tree" x="730" y="595" />
+            <use href="#tree" x="900" y="580" />
+            <use href="#tree" x="940" y="590" />
+            <use href="#tree" x="1100" y="585" />
+            <use href="#tree" x="1140" y="575" />
+            <use href="#tree" x="1180" y="590" />
+            <use href="#tree" x="1300" y="580" />
+            <use href="#tree" x="1340" y="590" />
+            <use href="#tree" x="1380" y="90" />
+            <use href="#tree" x="1410" y="120" />
+            <use href="#tree" x="1430" y="150" />
+            <use href="#tree" x="1420" y="190" />
+            <use href="#tree" x="1400" y="220" />
+            <use href="#tree" x="1350" y="380" />
+            <use href="#tree" x="1370" y="420" />
+            <use href="#tree" x="1390" y="460" />
+            <use href="#tree" x="1370" y="500" />
+            <use href="#tree" x="1380" y="540" />
+
+            <g class="top-row">
+              <rect
+                id="plot-12"
+                class="plot-shape"
+                x="150"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="192.5" y="165" class="plot-label">12</text>
+
+              <rect
+                id="plot-11"
+                class="plot-shape"
+                x="243"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="285.5" y="165" class="plot-label">11</text>
+
+              <rect
+                id="plot-10"
+                class="plot-shape"
+                x="336"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="378.5" y="165" class="plot-label">10</text>
+
+              <rect
+                id="plot-9"
+                class="plot-shape"
+                x="429"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="471.5" y="165" class="plot-label">9</text>
+
+              <rect
+                id="plot-8"
+                class="plot-shape"
+                x="522"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="564.5" y="165" class="plot-label">8</text>
+
+              <rect
+                id="plot-7"
+                class="plot-shape"
+                x="615"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="657.5" y="165" class="plot-label">7</text>
+
+              <rect
+                id="plot-6"
+                class="plot-shape"
+                x="708"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="750.5" y="165" class="plot-label">6</text>
+
+              <rect
+                id="plot-5"
+                class="plot-shape"
+                x="801"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="843.5" y="165" class="plot-label">5</text>
+
+              <rect
+                id="plot-4"
+                class="plot-shape"
+                x="894"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="936.5" y="165" class="plot-label">4</text>
+
+              <rect
+                id="plot-3"
+                class="plot-shape"
+                x="987"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="1029.5" y="165" class="plot-label">3</text>
+
+              <rect
+                id="plot-2"
+                class="plot-shape"
+                x="1080"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="1122.5" y="165" class="plot-label">2</text>
+
+              <rect
+                id="plot-1"
+                class="plot-shape"
+                x="1173"
+                y="70"
+                width="85"
+                height="180"
+              />
+              <text x="1215.5" y="165" class="plot-label">1</text>
+            </g>
+
+            <g class="bottom-row">
+              <rect
+                id="plot-13"
+                class="plot-shape"
+                x="150"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="187.5" y="475" class="plot-label">13</text>
+
+              <rect
+                id="plot-14"
+                class="plot-shape"
+                x="231"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="268.5" y="475" class="plot-label">14</text>
+
+              <rect
+                id="plot-15"
+                class="plot-shape"
+                x="312"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="349.5" y="475" class="plot-label">15</text>
+
+              <rect
+                id="plot-16"
+                class="plot-shape"
+                x="393"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="430.5" y="475" class="plot-label">16</text>
+
+              <rect
+                id="plot-17"
+                class="plot-shape"
+                x="474"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="511.5" y="475" class="plot-label">17</text>
+
+              <rect
+                id="plot-18"
+                class="plot-shape"
+                x="555"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="592.5" y="475" class="plot-label">18</text>
+
+              <rect
+                id="plot-19"
+                class="plot-shape"
+                x="636"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="673.5" y="475" class="plot-label">19</text>
+
+              <rect
+                id="plot-20"
+                class="plot-shape"
+                x="717"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="754.5" y="475" class="plot-label">20</text>
+
+              <rect
+                id="plot-21"
+                class="plot-shape"
+                x="798"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="835.5" y="475" class="plot-label">21</text>
+
+              <rect
+                id="plot-22"
+                class="plot-shape"
+                x="879"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="916.5" y="475" class="plot-label">22</text>
+
+              <rect
+                id="plot-23"
+                class="plot-shape"
+                x="960"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="997.5" y="475" class="plot-label">23</text>
+
+              <rect
+                id="plot-24"
+                class="plot-shape"
+                x="1041"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="1078.5" y="475" class="plot-label">24</text>
+
+              <rect
+                id="plot-25"
+                class="plot-shape"
+                x="1122"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="1159.5" y="475" class="plot-label">25</text>
+
+              <rect
+                id="plot-26"
+                class="plot-shape"
+                x="1203"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="1240.5" y="475" class="plot-label">26</text>
+
+              <rect
+                id="plot-27"
+                class="plot-shape"
+                x="1284"
+                y="380"
+                width="75"
+                height="180"
+              />
+              <text x="1321.5" y="475" class="plot-label">27</text>
+            </g>
+          </svg>
+        </div>
+      </main>
+    </div>
+
+    <div id="detailsModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="detailTitle">Plot Details</h2>
+          <span class="close-icon" onclick="closeModals()">&times;</span>
+        </div>
+
+        <div id="detailInfo" class="modal-body">
+          <div class="info-row">
+            <span class="info-label">Dimensions:</span>
+            <span id="detailSize"></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Total Area:</span>
+            <span id="detailArea"></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Status:</span>
+            <span id="detailStatus" class="status-pill"></span>
+          </div>
+
+          <div id="buyerDetails" class="buyer-box" style="display: none">
+            <h3>Booking & Payment Details</h3>
+            <p><strong>Name:</strong> <span id="detailBuyer"></span></p>
+            <p><strong>Phone:</strong> <span id="detailPhone"></span></p>
+            <p>
+              <strong>Agreed Total:</strong> ₹<span
+                id="detailTotalAmount"
+              ></span>
+              (<span id="detailFundingType"></span>)
+            </p>
+            <p>
+              <strong>Advance Paid:</strong> ₹<span id="detailAdvance"></span>
+              via <span id="detailAdvanceMode"></span>
+            </p>
+
+            <div class="schedule-summary">
+              <h4>Payment Schedule</h4>
+              <p>
+                Payable within <span id="detailScheduleDays"></span>: ₹<span
+                  id="detailScheduleAmount"
+                ></span>
+              </p>
+            </div>
+
+            <div class="schedule-summary" style="margin-top: 8px">
+              <h4>Agreement Details</h4>
+              <p>Expected Date: <span id="detailAgreementDate"></span></p>
+              <p>Payment Mode: <span id="detailAgreementMode"></span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button id="openBookingBtn" class="primary-btn">
+            Book This Plot
+          </button>
+          <button
+            id="unbookBtn"
+            class="secondary-btn"
+            style="
+              display: none;
+              background-color: #ef4444;
+              color: white;
+              border: none;
+            "
+          >
+            Cancel / Unbook Plot
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="bookingModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="bookingTitle">Customer Booking Details</h2>
+          <span class="close-icon" onclick="closeModals()">&times;</span>
+        </div>
+        <p class="booking-subtitle">
+          Registering Plot:
+          <strong id="bookingPlotNum" style="color: var(--primary)"></strong>
+        </p>
+
+        <div class="modal-body">
+          <div class="input-group">
+            <label>Full Name</label>
+            <input
+              type="text"
+              id="buyerName"
+              placeholder="e.g. Ramesh Kumar"
+              maxlength="30"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <label>Phone Number</label>
+            <input
+              type="tel"
+              id="buyerPhone"
+              placeholder="10-digit Mobile Number"
+              maxlength="10"
+              oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+              required
+            />
+          </div>
+
+          <div class="input-row">
+            <div class="input-group half">
+              <label>Agreed Total Amount (₹)</label>
+              <input
+                type="number"
+                id="totalAmount"
+                placeholder="e.g. 2500000"
+                required
+              />
+            </div>
+            <div class="input-group half">
+              <label>Funding Type</label>
+              <select id="fundingType">
+                <option value="Cash">Cash</option>
+                <option value="Bank Loan">Bank Loan</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="input-group half">
+              <label>Advance Amount (₹)</label>
+              <input
+                type="number"
+                id="advanceAmount"
+                placeholder="e.g. 50000"
+                required
+              />
+            </div>
+            <div class="input-group half">
+              <label>Advance Mode</label>
+              <select id="advanceMode">
+                <option value="Cash">Cash</option>
+                <option value="Cheque">Cheque</option>
+              </select>
+            </div>
+          </div>
+
+          <h4 class="form-section-title">Payment Schedule Terms</h4>
+          <div class="input-row">
+            <div class="input-group half">
+              <label>Pay Within (Time Period)</label>
+              <select id="scheduleDays">
+                <option value="30 Days">30 Days</option>
+                <option value="60 Days">60 Days</option>
+                <option value="90 Days">90 Days</option>
+              </select>
+            </div>
+            <div class="input-group half">
+              <label>Amount to be Paid (₹)</label>
+              <input
+                type="number"
+                id="scheduleAmount"
+                placeholder="e.g. 500000"
+              />
+            </div>
+          </div>
+
+          <h4 class="form-section-title">Agreement Terms</h4>
+          <div class="input-row">
+            <div class="input-group half">
+              <label>Agreement Payment Date</label>
+              <input type="date" id="agreementDate" />
+            </div>
+            <div class="input-group half">
+              <label>Agreement Payment Mode</label>
+              <select id="agreementMode">
+                <option value="Cheque">Cheque</option>
+                <option value="DD">DD (Demand Draft)</option>
+                <option value="Cash">Cash</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-actions double-btn">
+          <button class="secondary-btn" onclick="backToDetails()">Back</button>
+          <button
+            id="confirmBtn"
+            class="primary-btn submit-btn"
+            onclick="submitBooking()"
+          >
+            Confirm Booking
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
