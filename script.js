@@ -1,5 +1,5 @@
 const GOOGLE_WEB_APP_URL =
-  "https://script.google.com/macros/s/AKfycbyBqY57mL_MBNAZ1ZZyAkngGZGnLI8w-q--I-O4GHl3gKsyoiMD5TeyFz1-DhV8iFHP/exec";
+  "https://script.google.com/macros/s/AKfycbxCfnnbZ3I5FylpATzeUJ_JkAmPoA4cFnAYQJCcnZFL-n1BhJDXKOR4yov8F8_aJL18HA/exec";
 
 const plotDatabase = [
   {
